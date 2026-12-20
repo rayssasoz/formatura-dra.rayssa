@@ -8,7 +8,8 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Formatura Dra. Rayssa de Souza">
 <meta property="og:description" content="Você está convidado! Culto, colação e baile · 26 e 27 de fevereiro de 2027">
-<meta property="og:image" content="thumb.png">
+<meta property="og:image" content="https://rayssasoz.github.io/formatura-dra.rayssa/thumb.png">
+<meta property="og:url" content="https://rayssasoz.github.io/formatura-dra.rayssa/">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -79,7 +80,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 <header class="hero" id="inicio">
   <p class="eyebrow">✦ formatura 2027 ✦</p>
   <h1 class="std"><span class="l1">Save<em>the</em></span><span class="l2">Date</span></h1>
-  <div class="photo"><img src="img/canudo.jpg" alt="Rayssa sorrindo com o canudo"></div>
+  <div class="photo"><img src="canudo.jpg" alt="Rayssa sorrindo com o canudo"></div>
   <span class="spk" style="left:12%;top:44%;animation-delay:.2s"><svg viewBox="-12 -12 24 24" width="26" height="26" aria-hidden="true"><path d="M0 -11 C0.8 -2.2 2.2 -0.8 11 0 C2.2 0.8 0.8 2.2 0 11 C-0.8 2.2 -2.2 0.8 -11 0 C-2.2 -0.8 -0.8 -2.2 0 -11 Z" fill="currentColor"></path></svg></span>
   <span class="spk" style="right:13%;top:52%;color:var(--mar);animation-delay:1.1s"><svg viewBox="-12 -12 24 24" width="18" height="18" aria-hidden="true"><path d="M0 -11 C0.8 -2.2 2.2 -0.8 11 0 C2.2 0.8 0.8 2.2 0 11 C-0.8 2.2 -2.2 0.8 -11 0 C-2.2 -0.8 -0.8 -2.2 0 -11 Z" fill="currentColor"></path></svg></span>
   <span class="spk" style="right:20%;top:30%;animation-delay:1.8s"><svg viewBox="-12 -12 24 24" width="14" height="14" aria-hidden="true"><path d="M0 -11 C0.8 -2.2 2.2 -0.8 11 0 C2.2 0.8 0.8 2.2 0 11 C-0.8 2.2 -2.2 0.8 -11 0 C-2.2 -0.8 -0.8 -2.2 0 -11 Z" fill="currentColor"></path></svg></span>
@@ -111,7 +112,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
     <p class="eyebrow" data-r>Você está convidado para</p>
     <span class="sub" data-r style="--d:.2s">a formatura da</span>
     <svg class="sig" viewBox="0 0 420 150" role="img" aria-label="Dra. Rayssa" data-sig><text x="210" y="110" text-anchor="middle" font-size="104" textLength="390" lengthAdjust="spacingAndGlyphs">Dra. Rayssa</text></svg>
-    <div class="invite-photo" data-r><img src="img/hero.jpg" alt="Rayssa comemorando com o canudo" loading="lazy"></div>
+    <div class="invite-photo" data-r><img src="hero.jpg" alt="Rayssa comemorando com o canudo" loading="lazy"></div>
     <svg class="stamp" viewBox="0 0 300 300" aria-hidden="true" data-r style="--d:.4s"><use href="#selo"></use></svg>
     <p class="words" data-words>Entre códigos, provas e muitos prazos, chegou a hora de <span class="hl">levantar a taça</span> e eu quero você comemorando comigo!</p>
     <span class="by" data-r>Dra. Rayssa</span>
@@ -235,7 +236,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
         <b>Prata e brilho são exclusivos da formanda</b>
         <span>Nada de prata, paetê, lantejoula ou glitter. Todo o resto está liberado: o brilho da noite é só dela.</span>
       </div>
-      <div class="dress-photo" data-r style="--d:.15s"><img src="img/aponta.jpg" alt="Rayssa posando com o canudo" loading="lazy"></div>
+      <div class="dress-photo" data-r style="--d:.15s"><img src="aponta.jpg" alt="Rayssa posando com o canudo" loading="lazy"></div>
     </div>
   </div>
 </section>
@@ -463,7 +464,7 @@ function countDay(){
 /* story rail */
 const STORY=[["bebe5","Era uma vez…","Primeira audiência, já de traje de gala",-3],["bebe1","","Recebendo o primeiro honorário em brinquedo",2],["bebe2","","Cara de quem vai recorrer da sentença",-2],["bebe3","","Primeira sustentação oral",3],["bebe4","","Pose de quem já passou na OAB",-2],["lendo","5 anos depois…","Após 5 anos de Vade Mecum…",2],["livro","","De olho no prazo",-3],["perfil","","Quase lá",2],["estende","E finalmente…","Formei!",-2]];
 const rail=$('rail');
-rail.innerHTML=STORY.map(([f,k,c,r])=>`<figure style="--r:${r}deg"><img src="img/${f}.jpg" alt="${c}" loading="lazy" draggable="false"><figcaption>${k?`<small>${k.toUpperCase()}</small>`:''}${c}</figcaption></figure>`).join('');
+rail.innerHTML=STORY.map(([f,k,c,r])=>`<figure style="--r:${r}deg"><img src="${f}.jpg" alt="${c}" loading="lazy" draggable="false"><figcaption>${k?`<small>${k.toUpperCase()}</small>`:''}${c}</figcaption></figure>`).join('');
 const stp=()=>rail.firstElementChild.getBoundingClientRect().width+16;
 $('rp').onclick=()=>rail.scrollBy({left:-stp(),behavior:'smooth'});
 $('rn').onclick=()=>rail.scrollBy({left:stp(),behavior:'smooth'});
